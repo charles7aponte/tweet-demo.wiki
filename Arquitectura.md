@@ -21,7 +21,7 @@ Se complementa con caché y paginación, ya que en la consulta de un timeline, a
 }
 ```
 
-**Collection tweet **
+**Collection tweet**
 ```
 {
   "_id": ObjectId("..."),
